@@ -17,5 +17,5 @@ When you're creating text for displaying for example **score** or **title text**
 - Draw text to a window   
 `text->draw(window)`   
 
-![Result](http://imgur.com/a/KLWUI)
+![](http://imgur.com/M1cyWoy)
 
