@@ -10,8 +10,13 @@ When you're creating text for displaying for example **score** or **title text**
    
 ### Example for creating text and displaying it
 
- -1. Declare a new pointer   
-`ui::TextLabel *text`   
-`text = new ui::TextLabel(font, "Hello World", 24)`   
+- Declare a new pointer      
+`ui::TextLabel *text`      
+`text = new ui::TextLabel(font, "Hello World", 24)`      
+
+- Draw text to a window   
+`text->draw(window)`   
+
+
 
 
