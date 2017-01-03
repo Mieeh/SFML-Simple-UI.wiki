@@ -2,7 +2,7 @@
 
 ## Creating empty text with font loaded
 
-The constructor for creating a **empty text label** with a font loaded looks like this;       
+The constructor for creating an **empty text label** with a font loaded looks like this:          
 `TextLabel(const sf::Font& p_font);`  
 This creates a object with a font loaded, can be used when knowing that a text will be displayed at a **later point** in the program.   
    
