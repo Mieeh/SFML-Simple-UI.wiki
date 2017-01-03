@@ -1,0 +1,1 @@
+# Welcome to the SFML-Simple-UI wiki!
