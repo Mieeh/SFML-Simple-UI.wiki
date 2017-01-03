@@ -10,7 +10,7 @@ When you're creating text for displaying for example **score** or **title text**
    
 ### Example for creating text and displaying it
 
- *1. Declare a new pointer   
+ -1. Declare a new pointer   -2. KMS
 `ui::TextLabel *text`   
 `text = new ui::TextLabel(font, "Hello World", 24)`   
 
