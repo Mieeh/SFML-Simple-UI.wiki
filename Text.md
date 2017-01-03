@@ -19,3 +19,13 @@ When you're creating text for displaying for example **score** or **title text**
 
 ![](http://imgur.com/M1cyWoy)
 
+List for all TextLabel.h functions:
+
+* draw(sf::RenderTarget &target) 
+* std::string &getText()
+* setText(std::string a_text)
+* setColor(sf::Color a_color)
+* setFontSize(unsigned int a_size)
+* setPosition(sf::Vector2f a_pos)
+* setFont(sf::Font const &a_font)
+* centerText(sf::RenderWindow &a_window)
