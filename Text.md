@@ -12,11 +12,10 @@ When you're creating text for displaying for example **score** or **title text**
 
 - Declare a new pointer      
 `ui::TextLabel *text`      
-`text = new ui::TextLabel(font, "Hello World", 24)`      
+`text = new ui::TextLabel(font, "Hello World", 34)`      
 
 - Draw text to a window   
 `text->draw(window)`   
 
-
-
+![Result](http://imgur.com/a/KLWUI)
 
