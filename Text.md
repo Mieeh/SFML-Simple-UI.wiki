@@ -10,5 +10,7 @@ When you're creating text for displaying for example **score** or **title text**
    
 ### Example for creating text and displaying it
 
+`ui::TextLabel *text`   
+`text = new ui::TextLabel(font, "Hello World", 24)`   
 
 
